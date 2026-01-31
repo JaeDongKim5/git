@@ -1,0 +1,168 @@
+/* 전체 공통 컨테이너 */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 기본 */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* 헤더 */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+}
+
+.nav a:hover {
+  color: #3366ff;
+}
+
+/* 메인 */
+.main {
+  background: #f5f7ff;
+  padding: 120px 0;
+  text-align: center;
+}
+
+.main h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.main p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* 버튼 */
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #3366ff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+/* 갤러리 공통 */
+.gallery {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.gallery h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.gallery-list {
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.gallery-list li {
+  width: 250px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.gallery-list li img {
+  width: 100%;
+}
+
+.gallery-list li p {
+  padding: 15px;
+}
+
+/* hover */
+.gallery-list li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* 푸터 */
+.footer {
+  background: #f1f1f1;
+  padding: 40px 0;
+  border-top: 1px solid #ddd;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.copy {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #777;
+}
+
+/* ===========================
+ 반응형
+ =========================== */
+@media (max-width: 768px) {
+
+  .header-inner {
+      flex-direction: column;
+      align-items: flex-start;
+  }
+
+  .nav a {
+      margin: 5px 10px 0 0;
+      font-size: 14px;
+  }
+
+  .main h1 {
+      font-size: 28px;
+  }
+
+  .gallery h2 {
+      font-size: 24px;
+  }
+
+  .gallery-list {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .gallery-list li {
+      width: 100%;
+      max-width: 400px;
+  }
+}

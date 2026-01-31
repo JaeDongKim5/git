@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .highlight{color:rgb(3, 221, 210);font-size:30px;}
+    p{color:blue;font-weight: 100;text-align: left;}
+    .title{font-size:40px;}
+    #title{color:aqua;}
+    
+    .box{border: 1px solid #cd0ae7;}
+    .box1{margin: 20px;}
+    .box2{padding: 20px;}
+    .box3{margin:20px; padding: 20px;}
+
+    .block h1,.block p,.block div{border: 1px solid #f00;}
+    .inline span,.inline a{border: 1px solid rgb(9, 255, 0);}
+    .inline-block span,.inline-block a{border: 1px solid rgb(0, 60, 255);display: inline-block;width:300px;}
+    
+    .nv-btn{border: 1px solid #929292;
+    color: #000;
+    border-radius: 10px;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 15px;
+    }
+  </style>
+</head>
+<body>
+  <!-- <header id="title" class="title">abc</header> -->
+  <section>
+    <!-- <h2>제목입니다.</h2>
+    <p>내용입니다. <br>내용입니다.</p>
+    <ul>
+      <li class="title">1. 피자</li>
+      <li>2. 치킨</li>
+      <li>3. 라면</li>
+    </ul>
+    <ol>
+      <li class="title">숫자</li>
+      <li>숫자</li>
+      <li>숫자</li>
+    </ol>
+    <a href="https://www.naver.com" target="_blank">사이트로 이동</a>
+    <a href="https://www.naver.com"><img src="C:\Users\woejd\Downloads\20251208_154105.png" alt=""></a>
+        
+    <p>문장 안에서 <span class="highlight">특정 단어</span>만 색을 바꾸고 싶을 때</p>
+
+    <div class="box box1">텍스트 입니다.</div>
+    <div class="box box2"></div>
+    <div class="box box3"></div> -->
+    
+    <div class="wrapper">
+      <div class="block">
+        <h1>블럭요소</h1>
+        <div>블럭요소</div>
+        <p>블럭요소</p>
+      </div>
+      <div class="inline">
+        <span>인라인요소</span>
+        <a href="">인라인요소</a>
+      </div>
+      <div class="inline-block">
+        <span>인라인블럭 요소</span>
+        <a href="">인라인블럭 요소</a>
+      </div>
+      <a href="https://www.naver.com" class="nv-btn">버튼</a>
+    </div>
+  </section>
+  <footer></footer>
+</body>
+</html>
